@@ -10,4 +10,4 @@
 * **Supervisor** It is a heart of backend code and controls the users connections through web sockets, interaction with rest api server, managing the list of contexts. Implemented as singleton.
 * **Context** The set of API (facade) on backend. At this moment following types of context are implememted: account, workflow, workty, payment, device, ui-settings. Implemented as singletons.
 * **Coderunner** The single unit of code written on Javascript and executed on worker to run workty instance.
-* **End-users** The group of users that use Workty service with browser (Workty frontend UI) and Rest API.
+* **End-users** The group of users that use Workty service with browser (Frontend API) and Rest API.
