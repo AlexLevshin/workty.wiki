@@ -1,4 +1,4 @@
-<img src="https://cdn.rawgit.com/AlexLevshin/workty-wiki/43ace04c/images/hero-main.png" width="700" height="300">
+<img src="https://cdn.rawgit.com/AlexLevshin/workty-wiki/a682f824/images/hero-main.png" width="700" height="300">
 
 # What is Workty?
 
