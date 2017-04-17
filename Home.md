@@ -1,4 +1,4 @@
-![Hero](https://cdn.rawgit.com/AlexLevshin/workty-wiki/43ace04c/images/hero-main.svg)
+![Hero](https://github.com/AlexLevshin/workty-wiki/blob/master/images/hero-main.svg)
 
 # What is Workty?
 
