@@ -1,1 +1,1 @@
-# Visit [Workty](https://workty.com) for more information
+<div align="center"><h1>Visit <a href="https://workty.com" target="_blank">Workty</a></h1></div>
