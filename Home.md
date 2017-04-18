@@ -9,4 +9,4 @@ The generic schema of Workty architecture:
 ![Generic schema](https://github.com/AlexLevshin/workty-wiki/blob/master/images/generic_schema.png)
 </p>
 
-More information you can find here [Overview](https://github.com/AlexLevshin/workty/wiki/0.-Overview#terms)
+More information you can find here **[Overview](https://github.com/AlexLevshin/workty/wiki/0.-Overview#terms)**
